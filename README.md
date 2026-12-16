@@ -1,5 +1,7 @@
 # Sorteador de Amigo Secreto (Secret Santa Draw)
 
+**Live demo:** https://jest-sorteador-de-amigo-secreto.vercel.app
+
 A Portuguese-language Secret Santa app built with React and TypeScript to practice testing with Jest and React Testing Library. Add at least three participants and click **Iniciar brincadeira**. Each person can then select their name and click **Sortear** to see who they drew.
 
 ![Secret Santa setup screen with six fictional participants](screenshot.png)
